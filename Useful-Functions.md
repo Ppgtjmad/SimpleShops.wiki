@@ -1,14 +1,14 @@
-<b>How to set player rank</b>
+<b>Set player rank</b>
 
 ```
 /*
     _unit refers to the unit you want the rank to be set
     "COLONEL" refers to the rank you want to set
 */
-[_unit,"COLONEL"] call HG_fnc_setRank
+[_unit,"COLONEL"] call HG_fnc_setRank;
 ```
 
-<b>How to set vehicle ownership</b>
+<b>Set vehicle ownership</b>
 
 If you have a system in your mission that allows players to find vehicles on map and claim ownership, you can use this function:
 
@@ -17,6 +17,73 @@ If you have a system in your mission that allows players to find vehicles on map
     _vehicle refers to the actual vehicle you want to claim
     _unit refers to the new vehicle owner
 */
-[_vehicle,_unit] call HG_fnc_setOwner
+[_vehicle,_unit] call HG_fnc_setOwner;
 ```
 
+<b>Add or sub cash</b>
+
+```
+[500,0] call HG_fnc_addOrSubCash; // Add 500
+[500,1] call HG_fnc_addOrSubCash; // Sub 500
+```
+
+<b>Add or sub XP</b>
+
+Has to be enabled in config first see <b>enableXP</b>, same syntax as shown above:
+
+```
+[500,0] call HG_fnc_addOrSubXP; // Add 500
+[500,1] call HG_fnc_addOrSubXP; // Sub 500
+```
+
+<b>Add or sub kills count</b>
+
+Has to be enabled in config first see <b>enableKillCount</b>
+
+```
+[0] call HG_fnc_addOrSubKills; // Add 1 kill count
+[1] call HG_fnc_addOrSubKills; // Sub 1 kill count
+```
+
+<b>Check if player has enough money</b>
+
+```
+/*
+    _value is the value to check against
+    Returns:
+    true - Player has enough money
+    false - Player doesn't have enough money
+*/
+_hasEnough = [_value] call HG_fnc_hasEnoughMoney;
+```
+
+<b>Return currency as text</b>
+
+<i>See function header for more infos (HG\Functions\Generic folder)</i>
+
+```
+_500Dollars = [500,true] call HG_fnc_currencyToText; // Returns $500
+```
+
+<b>Check if passed value is numeric</b>
+
+```
+/*
+    _value is the value to check
+    Returns:
+    true - Passed value is a number
+    false - Passer value is not a number
+*/
+_isNumber = [500] call HG_fnc_isNumeric; // Returns true
+_isNumber = ["Banana"] call HG_fnc_isNumeric; // Returns false
+```
+
+<b>Return classname config</b>
+
+```
+/*
+    Useful for when you want to retrieve display name
+*/
+_config = ["arifle_MXC_F"] call HG_fnc_getConfig; // Returns "CfgWeapons"
+_name = getText(configFile >> _config >> "arifle_MXC_F" >> "displayName");
+```
