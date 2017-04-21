@@ -85,5 +85,5 @@ _isNumber = ["Banana"] call HG_fnc_isNumeric; // Returns false
     Useful for when you want to retrieve display name
 */
 _config = ["arifle_MXC_F"] call HG_fnc_getConfig; // Returns "CfgWeapons"
-_name = getText(configFile >> _config >> "arifle_MXC_F" >> "displayName");
+_name = getText(configFile >> _config >> "arifle_MXC_F" >> "displayName"); // Returns "MXC 6.5 mm"
 ```
