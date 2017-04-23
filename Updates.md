@@ -80,3 +80,10 @@ Global - Changed the HG_XP variable type, you will have to run this in editor be
 profileNamespace setVariable ["HG_XP",["PRIVATE",0]]; 
 saveProfileNamespace
 ```
+
+_**v 2.0 (milestone)**_<br/>
+Global - Added admin menu dialog for easier management (give money, xp etc... remotely)<br/>
+Global - Added admins array in main config (HG_Config.h) that goes along with the above addition<br/>
+Global - Fixed AI teamkill penalty<br/>
+Global - Fixed money not working in editor & dedicated environments<br/>
+Global - Fixed money & gear "hacking"
