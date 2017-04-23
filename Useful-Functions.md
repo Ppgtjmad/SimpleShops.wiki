@@ -41,8 +41,8 @@ Has to be enabled in config first see <b>enableXP</b>, same syntax as shown abov
 Has to be enabled in config first see <b>enableKillCount</b>
 
 ```
-[0] call HG_fnc_addOrSubKills; // Add 1 kill count
-[1] call HG_fnc_addOrSubKills; // Sub 1 kill count
+[0,10] call HG_fnc_addOrSubKills; // Add 10 kill count
+[1,10] call HG_fnc_addOrSubKills; // Sub 10 kill count
 ```
 
 <b>Check if player has enough money</b>
