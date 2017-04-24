@@ -82,7 +82,7 @@ saveProfileNamespace
 ```
 
 _**v 2.0 (milestone)**_<br/>
-Global - Added admin menu dialog for easier management (give money, xp etc... remotely)<br/>
+Global - Added admin menu dialog for easier management (give money, xp etc... remotely), default key is Left Windows (219)<br/>
 Global - Added admins array in main config (HG_Config.h) that goes along with the above addition<br/>
 Global - Fixed AI teamkill penalty<br/>
 Global - Fixed money not working in editor & dedicated environments<br/>
