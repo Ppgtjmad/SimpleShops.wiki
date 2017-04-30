@@ -6,3 +6,9 @@ HG\Config\HG_ClothingShopCfg.h
 HG\Config\HG_VehiclesShopCfg.h
 HG\Config\HG_WeaponsShopCfg.h
 ````
+
+To be able to use the admin menu in editor/singleplayer & in multiplayer as well the admins array should look like this (see HG_Config.h):
+
+```
+admins[] = {"_SP_PLAYER_","YOUR_PUID_HERE","SOMEONE_ELSE_PUID_HERE","ETC"}; // In SP getPlayerUID player command returns "_SP_PLAYER_"
+```
