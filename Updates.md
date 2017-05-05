@@ -75,7 +75,7 @@ Global - Added set owner function, set vehicle ownership on the go (HG_fnc_setOw
 Global - Added multiple ranks whitelist to shops (instead of only one rank for one shop)<br/>
 Global - Added arrows to set number of items to buy in weapons shop, you can now buy 1,2,3,4... magazines in one click<br/>
 Global - Altered fn_handleItems to reflect the above change<br/>
-Global - Changed the HG_XP variable type, you will have to run this in editor before tryin to join any server (you will lose your old XP & rank)
+Global - Changed the HG_XP variable type, you will have to run this in editor before trying to join any server (you will lose your old XP & rank)
 ```
 profileNamespace setVariable ["HG_XP",["PRIVATE",0]]; 
 saveProfileNamespace
@@ -87,3 +87,17 @@ Global - Added admins array in main config (HG_Config.h) that goes along with th
 Global - Fixed AI teamkill penalty<br/>
 Global - Fixed money not working in editor & dedicated environments<br/>
 Global - Fixed money & gear "hacking"
+
+_v 2.1_<br/>
+Global - Fixed saved rank not setting up properly<br/> 
+Global - Changed config layout<br/> 
+Global - Fixed name tags appearing on NPC<br/> 
+Global - Added Truck/Ship/Submarine vehicle types<br/> 
+Global - Added head mounted displays & binoculars saving<br/> 
+Global - Added vehicle inventory saving when closing inventory<br/> 
+Global - Added option to disable vehicles storing automatically when player disconnect (see HG_Config.h > storeVehiclesOnDisconnect)<br/> 
+Global - Fixed vehicles disappearing from garage when server crashes or restarts<br/> 
+Global - Added option to reset players garages when server starts (see HG_Config.h > resetGaragesOnServerStart)<br/> 
+Global - Fixed HUD not updating when connecting for the first time<br/> 
+Global - Added config for garages where you can set individual garages and what vehicle types you can store & also setup<br/>  spawn points & store point (see HG_GaragesCfg.h)<br/> 
+<b>Note that your old garages and store points won't work after the update due to system changes</b>
