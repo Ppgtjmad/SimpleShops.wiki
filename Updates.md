@@ -100,6 +100,6 @@ Global - Added option to disable vehicles storing automatically when player disc
 Global - Fixed vehicles disappearing from garage when server crashes or restarts<br/> 
 Global - Added option to reset players garages when server starts (see HG_Config.h > resetGaragesOnServerStart)<br/> 
 Global - Fixed HUD not updating when connecting for the first time<br/> 
-Global - Added config for garages where you can set individual garages and what vehicle types you can store & also setup spawn points & store point (see HG_GaragesCfg.h)<br/> 
+Global - Added config for garages where you can set individual garages and what vehicle types you can store & also setup spawn points & store point (see HG_GaragesCfg.h) see <a href="https://github.com/Ppgtjmad/SimpleShops/wiki/Usage">Usage</a> <i>Virtual Garage</i> part<br/> 
 <b>Note #1 Your old garages and store points won't work after the update due to system changes</b><br/>
 <b>Note #2 Make sure to reset both client & server profile vars -> username.vars.Arma3Profile (you will lose all your saved stuff)</b>
