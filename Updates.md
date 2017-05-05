@@ -95,7 +95,7 @@ Global - Fixed name tags appearing on NPC<br/>
 Global - Added Truck/Ship/Submarine vehicle types<br/> 
 Global - Added head mounted displays & binoculars saving<br/> 
 Global - Added vehicle inventory saving when closing inventory<br/> 
-Global - Added option to disable vehicles storing automatically when player disconnect (see HG_Config.h > storeVehiclesOnDisconnect)<br/> 
+Global - Added option to disable vehicles storing automatically when player disconnects (see HG_Config.h > storeVehiclesOnDisconnect)<br/> 
 Global - Fixed vehicles disappearing from garage when server crashes or restarts<br/> 
 Global - Added option to reset players garages when server starts (see HG_Config.h > resetGaragesOnServerStart)<br/> 
 Global - Fixed HUD not updating when connecting for the first time<br/> 
