@@ -20,10 +20,7 @@ this addAction["<img image='HG\UI\car.paa' size='1.5'/><t color='#FF0000'>Open V
 
 _Virtual Garage_
 ```
-this addAction["<img image='HG\UI\garage.paa' size='1.5'/><t color='#FF0000'>Open Garage</t>",{_this call HG_fnc_dialogOnLoadGarage},["garage_spawn_1"],0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
-this addAction["<img image='HG\UI\garage.paa' size='1.5'/><t color='#FF0000'>Store Vehicle</t>",{_this call HG_fnc_storeVehicleC},"garage_store",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
+this addAction["<img image='HG\UI\garage.paa' size='1.5'/><t color='#FF0000'>Open Garage</t>",{_this call HG_fnc_dialogOnLoadGarage},"HG_DefaultGarage",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
+this addAction["<img image='HG\UI\garage.paa' size='1.5'/><t color='#FF0000'>Store Vehicle</t>",{_this call HG_fnc_storeVehicleC},"HG_DefaultGarage",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
 ```
-["garage_spawn_1"] is an array of strings (markers) that are required to spawn vehicles, you can have many<br/>
-"garage_store" is the marker where you have to park your vehicle for the garage system to be able to detect it & therefore store it properly
-
-Note: A store point can also be used as a spawn point & reciprocally
+"HG_DefaultGarage" refers to the class in the garages config, can be anything you want as long as it's defined in the proper config file
