@@ -14,10 +14,16 @@ If you have a system in your mission that allows players to find vehicles on map
 
 ```
 /*
-    _vehicle refers to the actual vehicle you want to claim
+    If the the function is used locally (e.g using addAction...)
+    (_this select 0) refers to the vehicle
+*/
+[(_this select 0)] call HG_fnc_setOwner;
+
+/*
+    Else... remote execution
     _unit refers to the new vehicle owner
 */
-[_vehicle,_unit] call HG_fnc_setOwner;
+[_vehicle,_unit] remoteExecCall ["HG_fnc_setOwner",_unit,false];
 ```
 
 <b>Add or sub cash</b>
