@@ -103,3 +103,13 @@ Global - Fixed HUD not updating when connecting for the first time<br/>
 Global - Added config for garages where you can set individual garages and what vehicle types you can store & also setup spawn points & store point (see HG_GaragesCfg.h) see <a href="https://github.com/Ppgtjmad/SimpleShops/wiki/Usage">Usage</a> <i>Virtual Garage</i> part<br/> 
 <b>Note #1 Your old garages and store points won't work after the update due to system changes</b><br/>
 <b>Note #2 Make sure to reset both client & server profile vars -> username.vars.Arma3Profile (you will lose all your saved stuff)</b>
+
+_v 2.2_<br/>
+Global - Added addAction localization<br/>
+Global - Added warning message when trying to empty vehicle inventory<br/>
+Global - Fixed vehicle locking itself when changing locality (get in)<br/>
+Global - Redo give money dialog<br/>
+Garage - If the store point isn't defined player position is used to detect vehicles in a certain radius<br/>
+Vehicle shop - Added "buy to garage" option via button (see HG_Config.h > enableBuyToGarage)<br/>
+Vehicle shop - Fixed selected vehicle seat count display was wrong<br/>
+Global - <b>extDB3 support</b> see dedicated wiki <a href="https://github.com/Ppgtjmad/SimpleShops/wiki/Database">page</a> for instructions
