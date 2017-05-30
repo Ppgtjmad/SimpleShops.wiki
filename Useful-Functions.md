@@ -14,7 +14,7 @@ If you have a system in your mission that allows players to find vehicles on map
 
 ```
 /*
-    If the the function is used locally (e.g using addAction...)
+    If the function is used locally (e.g using addAction...)
     (_this select 0) refers to the vehicle
 */
 [(_this select 0)] call HG_fnc_setOwner;
