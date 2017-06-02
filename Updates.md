@@ -109,6 +109,7 @@ Global - Added addAction localization<br/>
 Global - Added warning message when trying to empty vehicle inventory<br/>
 Global - Fixed vehicle locking itself when changing locality (get in)<br/>
 Global - Redo give money dialog<br/>
+Global - Weapons in inventory are now saved *WITHOUT ATTACHMENTS*
 Garage - If the store point isn't defined player position is used to detect vehicles in a certain radius<br/>
 Vehicle shop - Added "buy to garage" option via button (see HG_Config.h > enableBuyToGarage)<br/>
 Vehicle shop - Fixed selected vehicle seat count display was wrong<br/>
