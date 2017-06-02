@@ -108,6 +108,7 @@ _v 2.2_<br/>
 Global - Added addAction localization<br/>
 Global - Added warning message when trying to empty vehicle inventory<br/>
 Global - Fixed vehicle locking itself when changing locality (get in)<br/>
+Global - Dialogs sizes are now better scaled (<a href="https://github.com/Ppgtjmad/SimpleShops/issues/2">Issue #2</a>)<br/>
 Global - Redo give money dialog<br/>
 Global - Weapons in inventory are now saved *WITHOUT ATTACHMENTS*<br/>
 Garage - If the store point isn't defined player position is used to detect vehicles in a certain radius<br/>
