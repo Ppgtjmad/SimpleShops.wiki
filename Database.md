@@ -4,17 +4,29 @@ Since v2.2 extDB3 support has been added and is available to advanced users, req
 - SQL knowledge
 - extDB3 knowledge, setup & ready (including async function for database calls)
 
-Open **HG_Config.h**, find (l.78)
+To enable it open **HG_Config.h** find (l.81)
 
 ```
 /* SAVING */
 savingMethod = "";
 savingProtocol = "";
-asyncFunction = "";
 ```
 
 **savingMethod** has to be set to **"extDB"**  
-**savingProtocol** has to be either **"SQL"** or **"SQL_CUSTOM"** depends on the protocol extDB3 is set to   
-**asyncFunction**  
+**savingProtocol** has to be either **"SQL"** or **"SQL_CUSTOM"** depends on the protocol extDB3 is set to (if you put the wrong protocol you will get errors)
 
+List of files where you have to add the async function calls (query types in bold):
+
+HG\Setup\fn_playerServerInitialization.sqf (l.81/92/102) **SELECT / SELECT / INSERT**  
+HG\Functions\Server\fn_activeReset.sqf (l.38) **UPDATE**  
+HG\Functions\Server\fn_clientToServer.sqf (l.39) **UPDATE**  
+HG\Functions\Server\fn_deleteVehicle.sqf (l.32) **DELETE**  
+HG\Functions\Server\fn_disconnect.sqf (l.63) **UPDATE**  
+HG\Functions\Server\fn_getGear.sqf (l.161) **UPDATE**  
+HG\Functions\Server\fn_getInventory.sqf (l.25) **UPDATE**  
+HG\Functions\Server\fn_requestGarage.sqf (l.19) **SELECT**  
+HG\Functions\Server\fn_resetGarages.sqf (l.34) **DELETE**  
+HG\Functions\Server\fn_setInventory.sqf (l.22) **SELECT**  
+HG\Functions\Server\fn_spawnVehicle.sqf (l.38) **INSERT / UPDATE**  
+HG\Functions\Server\fn_storeVehicleS.sqf (l.49) **INSERT / UPDATE**  
 
