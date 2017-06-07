@@ -105,13 +105,15 @@ Global - Added config for garages where you can set individual garages and what 
 <b>Note #2 Make sure to reset both client & server profile vars -> username.vars.Arma3Profile (you will lose all your saved stuff)</b>
 
 _v 2.2_<br/>
-Global - Added addAction localization<br/>
+Global - Added addAction localization (only those added via scripts atm)<br/>
 Global - Added warning message when trying to empty vehicle inventory<br/>
 Global - Fixed vehicle locking itself when changing locality (get in)<br/>
 Global - Dialogs sizes are now better scaled (<a href="https://github.com/Ppgtjmad/SimpleShops/issues/2">Issue #2</a>)<br/>
 Global - Redo give money dialog<br/>
+Global - Redo HUD<br/>
+Global - Added shop discount per rank option (see HG_Config.h > HG_MasterCfg > RANK > <b>wShopDiscount</b> / <b>cShopDiscount</b> / <b>vShopDiscount</b> respectively)<br/>
 Global - Weapons in inventory are now saved *WITHOUT ATTACHMENTS*<br/>
 Garage - If the store point isn't defined player position is used to detect vehicles in a certain radius<br/>
-Vehicle shop - Added "buy to garage" option via button (see HG_Config.h > enableBuyToGarage)<br/>
+Vehicle shop - Added toggleable "buy to garage" option via button (see HG_Config.h > <b>enableBuyToGarage</b>)<br/>
 Vehicle shop - Fixed selected vehicle seat count display was wrong<br/>
 Global - <b>extDB3 support</b> see dedicated wiki <a href="https://github.com/Ppgtjmad/SimpleShops/wiki/Database">page</a> for instructions
