@@ -4,6 +4,8 @@ Since v2.2 extDB3 support has been added and is available to advanced users, req
 - SQL knowledge
 - extDB3 knowledge, setup & ready (including async function for database calls)
 
+_**If you don't have these, don't mind reading the following.**_
+
 Required steps:
 
 * First, open Database\HG_SimpleShops.sql and replace **insert_existing_database_name_here** with your database name (the one used in your **extdb3-confi.ini**)
