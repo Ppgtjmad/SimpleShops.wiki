@@ -4,7 +4,12 @@ Since v2.2 extDB3 support has been added and is available to advanced users, req
 - SQL knowledge
 - extDB3 knowledge, setup & ready (including async function for database calls)
 
-To enable it open **HG_Config.h** find (l.81)
+Required steps:
+
+* First, open Database\HG_SimpleShops.sql and replace **insert_existing_database_name_here** with your database name (the one used in your **extdb3-confi.ini**)
+* Run the said file against your database
+* If you use prepared statements, make sure to merge extDB3\@extDB3\sql_custom\to_merge_with_your_custom_file.ini with yours
+* To enable it open **HG_Config.h** find (l.81)
 
 ```
 /* SAVING */
@@ -15,7 +20,7 @@ savingProtocol = "";
 **savingMethod** has to be set to **"extDB"**  
 **savingProtocol** has to be either **"SQL"** or **"SQL_CUSTOM"** depends on the protocol extDB3 is set to (if you put the wrong protocol you will get errors)
 
-List of files where you have to add the async function calls (query types in bold):
+* List of files where you have to add the async function calls (query types in bold):
 
 HG\Setup\fn_playerServerInitialization.sqf (l.81/92/102) **SELECT / SELECT / INSERT**  
 HG\Functions\Server\fn_activeReset.sqf (l.38) **UPDATE**  
