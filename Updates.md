@@ -105,6 +105,7 @@ Global - Added config for garages where you can set individual garages and what 
 <b>Note #2 Make sure to reset both client & server profile vars -> username.vars.Arma3Profile (you will lose all your saved stuff)</b>
 
 _v 2.2_<br/>
+Global - Separation of client & server functions in their respective folders HG\Functions\Client - HG\Functions\Server<br/>
 Global - Added addAction localization (only those added via scripts atm)<br/>
 Global - Added warning message when trying to empty vehicle inventory<br/>
 Global - Fixed vehicle locking itself when changing locality (get in)<br/>
