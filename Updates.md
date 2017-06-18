@@ -118,3 +118,11 @@ Garage - If the store point isn't defined player position is used to detect vehi
 Vehicle shop - Added toggleable "buy to garage" option via button (see HG_Config.h > <b>enableBuyToGarage</b>)<br/>
 Vehicle shop - Fixed selected vehicle seat count display was wrong<br/>
 Global - <b>extDB3 support</b> see dedicated wiki <a href="https://github.com/Ppgtjmad/SimpleShops/wiki/Database">page</a> for instructions
+
+_v 2.3_<br/>
+Global - Clothing shop is now gear shop (weapons have to be added there) & Weapons shop is now items shop (for magazines, scopes, mines etc...). This change unlocks <b>weapon preview</b><br/>
+Global - Renamed wShopDiscount / cShopDiscount to <b>iShopDiscount</b> / <b>gShopDiscount</b> respectively<br/>
+Global - Renamed HG_ClothingShopCfg.h / HG_WeaponsShopCfg.h to <b>HG_GearShopCfg.h</b> / <b>HG_ItemsShopCfg.h</b> respectively<br/>
+Global - Changed addActions to reflect the shop changes (also removed the clothing.paa icon and replaced with gear.paa)
+Global - Fixed _discount variable error<br/>
+Global - Fixed HG_fnc_disconnect function<br/>
