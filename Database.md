@@ -27,7 +27,7 @@ HG\Functions\Server\fn_activeReset.sqf (l.38) **UPDATE**
 HG\Functions\Server\fn_clientToServer.sqf (l.39) **UPDATE**  
 HG\Functions\Server\fn_deleteVehicle.sqf (l.32) **DELETE**  
 HG\Functions\Server\fn_disconnect.sqf (l.43) **UPDATE**  
-HG\Functions\Server\fn_getGear.sqf (l.161) **UPDATE**  
+HG\Functions\Client\fn_getGear.sqf (l.161) **UPDATE**  
 HG\Functions\Server\fn_getInventory.sqf (l.25) **UPDATE**  
 HG\Functions\Server\fn_requestGarage.sqf (l.19) **SELECT**  
 HG\Functions\Server\fn_resetGarages.sqf (l.34) **DELETE**  
