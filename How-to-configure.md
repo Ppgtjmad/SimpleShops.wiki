@@ -2,10 +2,10 @@ There are 5 config files:
 
 ````
 HG\Config\HG_Config.h
-HG\Config\HG_ClothingShopCfg.h
 HG\Config\HG_GaragesCfg.h
+HG\Config\HG_GearShopCfg.h
+HG\Config\HG_ItemsShopCfg.h
 HG\Config\HG_VehiclesShopCfg.h
-HG\Config\HG_WeaponsShopCfg.h
 ````
 
 To be able to use the admin menu in editor/singleplayer & in multiplayer as well the admins array should look like this (see HG_Config.h):
