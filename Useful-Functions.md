@@ -65,7 +65,7 @@ _hasEnough = [_value] call HG_fnc_hasEnoughMoney;
 
 <b>Return currency as text</b>
 
-<i>See function header for more infos (HG\Functions\Generic folder)</i>
+<i>See function header for more infos (HG\Functions\Client\Generic folder)</i>
 
 ```
 _500Dollars = [500,true] call HG_fnc_currencyToText; // Returns $500
