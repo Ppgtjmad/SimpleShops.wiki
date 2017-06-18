@@ -26,7 +26,7 @@ HG\Setup\fn_playerServerInitialization.sqf (l.81/92/102) **SELECT / SELECT / INS
 HG\Functions\Server\fn_activeReset.sqf (l.38) **UPDATE**  
 HG\Functions\Server\fn_clientToServer.sqf (l.39) **UPDATE**  
 HG\Functions\Server\fn_deleteVehicle.sqf (l.32) **DELETE**  
-HG\Functions\Server\fn_disconnect.sqf (l.63) **UPDATE**  
+HG\Functions\Server\fn_disconnect.sqf (l.43) **UPDATE**  
 HG\Functions\Server\fn_getGear.sqf (l.161) **UPDATE**  
 HG\Functions\Server\fn_getInventory.sqf (l.25) **UPDATE**  
 HG\Functions\Server\fn_requestGarage.sqf (l.19) **SELECT**  
