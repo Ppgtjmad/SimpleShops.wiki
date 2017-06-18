@@ -1,20 +1,20 @@
 Action to open shop dialogs (from editor placed object):
 
-_Weapons Shop_
+_Items Shop_
 ```
-this addAction["<img image='HG\UI\Icons\gun.paa' size='1.5'/><t color='#FF0000'>Open Weapons Shop</t>",{_this call HG_fnc_dialogOnLoadItems},"HG_DefaultShop",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
+this addAction["<img image='HG\UI\Icons\money.paa' size='1.5'/><t color='#FF0000'>"+(localize "STR_HG_ITEMS_SHOP")+"</t>",{_this call HG_fnc_dialogOnLoadItems},"HG_DefaultShop",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
 ```
 "HG_DefaultShop" refers to the class in the vehicles shop config, can be anything you want as long as it's defined in the proper config file
 
-_Clothing Shop_
+_Gear Shop_
 ```
-this addAction["<img image='HG\UI\Icons\clothing.paa' size='1.5'/><t color='#FF0000'>Open Clothing Shop</t>",{_this call HG_fnc_dialogOnLoadClothing},"HG_DefaultShop",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
+this addAction["<img image='HG\UI\Icons\money.paa' size='1.5'/><t color='#FF0000'>"+(localize "STR_HG_GEAR_SHOP")+"</t>",{_this call HG_fnc_dialogOnLoadGear},"HG_DefaultShop",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
 ```
 "HG_DefaultShop" refers to the class in the vehicles shop config, can be anything you want as long as it's defined in the proper config file
 
 _Vehicles Shop_
 ```
-this addAction["<img image='HG\UI\Icons\car.paa' size='1.5'/><t color='#FF0000'>Open Vehicles Shop</t>",{_this call HG_fnc_dialogOnLoadVehicles},"HG_DefaultShop",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
+this addAction["<img image='HG\UI\Icons\money.paa' size='1.5'/><t color='#FF0000'>Vehicles Shop</t>",{_this call HG_fnc_dialogOnLoadVehicles},"HG_DefaultShop",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
 ```
 "HG_DefaultShop" refers to the class in the vehicles shop config, can be anything you want as long as it's defined in the proper config file
 
