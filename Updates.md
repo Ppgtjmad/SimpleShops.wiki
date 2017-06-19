@@ -124,6 +124,6 @@ Global - Added addAction localization (external ones eg: in mission)<br/>
 Global - Clothing shop is now gear shop (weapons have to be added there) & Weapons shop is now items shop (for magazines, scopes, mines etc...). This change unlocks <b>weapon preview</b><br/>
 Global - Renamed wShopDiscount / cShopDiscount to <b>iShopDiscount</b> / <b>gShopDiscount</b> respectively<br/>
 Global - Renamed HG_ClothingShopCfg.h / HG_WeaponsShopCfg.h to <b>HG_GearShopCfg.h</b> / <b>HG_ItemsShopCfg.h</b> respectively<br/>
-Global - Changed addActions to reflect the shop changes (also removed the clothing.paa icon and replaced with gear.paa)
-Global - Fixed _discount variable error<br/>
+Global - Changed addActions to reflect the shop changes (also replaced addActions icons with money.paa)
+Global - Fixed _discount variable error in shops<br/>
 Global - Fixed HG_fnc_disconnect function<br/>
