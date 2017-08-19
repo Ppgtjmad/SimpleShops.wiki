@@ -8,7 +8,7 @@ Required steps:
 
 * First, open Database\HG_SimpleShops.sql and replace **insert_existing_database_name_here** with your database name (the one used in your **extdb3-conf.ini**)
 * Run the said file against your database
-* If you use prepared statements, make sure to merge extDB3\\@extDB3\sql_custom\to_merge_with_your_custom_file.ini with yours
+* If you use prepared statements, make sure to merge extDB3\@extDB3\sql_custom\custom.ini with yours or use mine if you don't have one already
 * To enable it open **HG_Config.h** find (l.81)
 
 ```
