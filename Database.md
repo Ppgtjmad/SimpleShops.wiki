@@ -33,5 +33,5 @@ HG\Functions\Server\fn_requestGarage.sqf (l.19) **SELECT**
 HG\Functions\Server\fn_resetGarages.sqf (l.34) **DELETE**  
 HG\Functions\Server\fn_setInventory.sqf (l.22) **SELECT**  
 HG\Functions\Server\fn_spawnVehicle.sqf (l.38) **INSERT / UPDATE**  
-HG\Functions\Server\fn_storeVehicleS.sqf (l.49) **INSERT / UPDATE**  
+HG\Functions\Server\fn_storeVehicleServer.sqf (l.49) **INSERT / UPDATE**  
 
