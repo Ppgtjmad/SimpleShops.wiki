@@ -29,8 +29,10 @@ If you have a system in your mission that allows players to find vehicles on map
 <b>Add or sub cash</b>
 
 ```
-[500,0] call HG_fnc_addOrSubCash; // Add 500
-[500,1] call HG_fnc_addOrSubCash; // Sub 500
+[500,0] call HG_fnc_addOrSubCash; // Add 500 to cash
+[500,1] call HG_fnc_addOrSubCash; // Sub 500 from cash
+[500,0,1] call HG_fnc_addOrSubCash; // Add 500 to bank
+[500,1,1] call HG_fnc_addOrSubCash; // Sub 500 from bank
 ```
 
 <b>Add or sub XP</b>
