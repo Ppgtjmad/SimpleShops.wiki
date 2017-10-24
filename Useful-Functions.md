@@ -59,10 +59,14 @@ Has to be enabled in config first see <b>enableKillCount</b>
 /*
     _value is the value to check against
     Returns:
-    true - Player has enough money
-    false - Player doesn't have enough money
+    true - Player has enough
+    false - Player doesn't have enough
 */
+// Syntax
 _hasEnough = [_value] call HG_fnc_hasEnoughMoney;
+// Examples
+_has500Cash = [500] call HG_fnc_hasEnoughMoney; // Returns true if HG_Cash variable >= 500 else false
+_has500InBank = [500,1] call HG_fnc_hasEnoughMoney; // Returns true if HG_Bank variable >= 500 else false
 ```
 
 <b>Return currency as text</b>
