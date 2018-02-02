@@ -6,7 +6,7 @@ _**If you don't have these, don't mind reading the following.**_
 
 Required steps:
 
-* First, open extDB3\\@extDB3\\**extdb3-conf.ini** and under **[HG]** these have to match your DB setup:
+* First, open extDB3\\@extDB3\\**extdb3-conf.ini** and under **[HG]** these settings have to match your DB setup:
 
 ```
 IP = 127.0.0.1
@@ -17,7 +17,7 @@ Password =  changeme
 
 * Move **@extDB3** & extDB3\\**tbbmalloc.dll** & extDB3\\**tbbmalloc_x64.dll** to your Arma 3 root directory
 * Open Database folder and run **HG_SimpleShops.sql** against your database
-* To enable it open **HG_Config.h** find l.87:
+* To enable it open **HG_Config.h** find l.110:
 
 ```
 savingMethod = "Profile";
