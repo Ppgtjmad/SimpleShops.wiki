@@ -1,4 +1,4 @@
-There are 3 variables you can check while in game:
+There are 4 variables you can check while in game:
 
 ```
 /*
