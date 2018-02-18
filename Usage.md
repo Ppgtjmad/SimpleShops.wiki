@@ -38,4 +38,4 @@ this addAction["<img image='HG\UI\Icons\car.paa' size='1.5'/><t color='#FF0000'>
 **"HG_DefaultDealer"** refers to the class in the dealers config (**HG_DealersCfg.h**), can be anything you want as long as it's defined in the proper config file
 
 _ATM_  
-There is nothing to do, just enable it in config and find a ATM in game (only A3 default ATMs are detected) OR name any object with prefix **atm_** like so atm_whatever
+There is nothing to do, just enable it in config and find an ATM in game (only A3 default ATMs are detected) OR name any object with prefix **atm_** like so atm_whatever
