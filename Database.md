@@ -24,7 +24,7 @@ savingMethod = "Profile";
 ```
 
 **savingMethod** has to be set to **"extDB"**  
-**extDBProtocol** has to be either **"SQL"** (for raw sql) or **"SQL_CUSTOM"** (for prepared statements)
+**extDBProtocol** has to be either **"SQL"** (for raw sql) or **"SQL_CUSTOM"** (for prepared statements **More secure**)
 
 * Don't forget to add **@extDB3** to your launch parameters! (If testing locally e.g on your computer BattlEye will block extDB dll from loading... so disable BattlEye first in launcher)
 
