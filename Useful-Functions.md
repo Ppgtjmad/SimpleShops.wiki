@@ -14,13 +14,16 @@ If you have a system in your mission that allows players to find vehicles on map
 
 ```
 /*
-    If the function is used locally (e.g using addAction...)
+    If the function is used locally (e.g using addAction in init box)
     (_this select 0) refers to the vehicle
+    Example:
+    this addAction["Claim this vehicle",{[(_this select 0)] call HG_fnc_setOwner},"",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
 */
 [(_this select 0)] call HG_fnc_setOwner;
 
 /*
     Else... remote execution
+    _vehicle refers to the vehicle you want to give ownership of to _unit
     _unit refers to the new vehicle owner
 */
 [_vehicle,_unit] remoteExecCall ["HG_fnc_setOwner",_unit,false];
