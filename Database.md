@@ -1,4 +1,4 @@
-Since v2.2 extDB3 support has been added and is available to advanced users, requirements are:
+extDB3 support is available to advanced users, requirements are:
 - SQL knowledge
 - extDB3 knowledge
 
