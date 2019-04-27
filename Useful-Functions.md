@@ -28,7 +28,7 @@ this addAction["Claim this vehicle",{[(_this select 0)] call HG_fnc_setOwner},""
 /*
     You can also remote execute the addAction so that it's available to anyone (useful for dynamically spawned vehicles 
     during mission)
-    _vehicle is the dynamically spawned vehicle
+    _vehicle is the dynamically spawned vehicle in your script
 */
 [_vehicle,["Claim this vehicle",{[(_this select 0)] call HG_fnc_setOwner},"",0,false,false,"",'(alive player) && !dialog && player distance _target < 3']] remoteExec ["addAction",-2,true];
 ```
