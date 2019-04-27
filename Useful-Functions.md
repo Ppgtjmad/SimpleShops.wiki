@@ -78,7 +78,7 @@ _has500InBank = [500,1] call HG_fnc_hasEnoughMoney; // Returns true if HG_Bank v
 
 <b>Return currency as text</b>
 
-<i>See function header for more infos (HG\Functions\Client\Generic folder)</i>
+<i>See function header for more infos (HG\Functions\Client\Generic\<b>fn_currencyToText.sqf</b> folder)</i>
 
 ```
 _500Dollars = [500,true] call HG_fnc_currencyToText; // Returns $500
