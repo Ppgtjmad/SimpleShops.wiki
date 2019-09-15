@@ -1,7 +1,8 @@
 <b>Set player rank</b>
 
-_unit refers to the unit you want the rank to be set
+_unit refers to the unit you want the rank to be set  
 "COLONEL" refers to the rank you want to set
+
 ```
 [_unit,"COLONEL"] call HG_fnc_setRank;
 ```
