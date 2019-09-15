@@ -31,4 +31,4 @@ class CfgFunctions
 ```
 
 Note#1: If your already have a description.ext just copy the relevant parts<br/>
-Note#2: Since v2.2, database support has been added that requires further configuration, see <a href="https://github.com/Ppgtjmad/SimpleShops/wiki/Database">Database Wiki</a>
+Note#2: Database support has been added that requires further configuration, see <a href="https://github.com/Ppgtjmad/SimpleShops/wiki/Database">Database Wiki</a>
