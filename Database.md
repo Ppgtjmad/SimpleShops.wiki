@@ -12,7 +12,7 @@ Required steps:
 IP = 127.0.0.1
 Port = 3306
 Username = changeme
-Password =  changeme
+Password = changeme
 ````
 
 * Move **@extDB3** & extDB3\\**tbbmalloc.dll** & extDB3\\**tbbmalloc_x64.dll** to your Arma 3 root directory
