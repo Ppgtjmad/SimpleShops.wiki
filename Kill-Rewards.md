@@ -6,8 +6,8 @@ If you use AIs in your mission, make sure to add the required line in the file w
 ## Ways to call it
 
 ### In script
+_unit is the AI unit, variable name can be anything...
 ```
-// _unit is the AI unit, variable name can be anything...
 [_unit] call HG_fnc_aiUnitSetup;
 ```
 
