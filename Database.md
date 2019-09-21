@@ -1,6 +1,7 @@
 extDB3 support is available to advanced users, requirements are:
 - SQL knowledge
-- extDB3 knowledge
+- extDB3 knowledge  
+- An already setup database
 
 _**If you don't have these, don't mind reading the following.**_
 
