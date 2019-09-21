@@ -1,4 +1,4 @@
-extDB3 support is available to advanced users, requirements are:
+extDB3 support is available to **advanced users**, requirements are:
 - SQL knowledge
 - extDB3 knowledge  
 - An already setup database
