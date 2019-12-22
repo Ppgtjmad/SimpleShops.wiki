@@ -1,4 +1,4 @@
-<b>Set player rank</b>
+<b>[Set player rank](#set-player-rank)</b>
 
 _unit refers to the unit you want the rank to be set  
 "COLONEL" refers to the rank you want to set
