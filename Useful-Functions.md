@@ -7,7 +7,7 @@ _unit refers to the unit you want the rank to be set
 [_unit,"COLONEL"] call HG_fnc_setRank;
 ```
 
-<b>Set vehicle ownership</b>
+<b>[Set vehicle ownership](#set-vehicle-ownership)</b>
 
 If you have a system in your mission that allows players to find vehicles on map and claim ownership, you can use this function:
 
@@ -29,7 +29,7 @@ _vehicle is the dynamically spawned vehicle in your script
 [_vehicle,["Claim this vehicle",{[(_this select 0)] call HG_fnc_setOwner},"",0,false,false,"",'(alive player) && !dialog && player distance _target < 3']] remoteExec ["addAction",-2,true];
 ```
 
-<b>Add or sub cash</b>
+<b>[Add or sub cash](#add-or-sub-cash)</b>
 
 ```
 [500,0] call HG_fnc_addOrSubCash; // Add 500 to cash
@@ -38,7 +38,7 @@ _vehicle is the dynamically spawned vehicle in your script
 [500,1,1] call HG_fnc_addOrSubCash; // Sub 500 from bank
 ```
 
-<b>Add or sub XP</b>
+<b>[Add or sub XP](#add-or-sub-xp)</b>
 
 Has to be enabled in config first see <b>enableXP</b>, same syntax as shown above:
 
@@ -47,7 +47,7 @@ Has to be enabled in config first see <b>enableXP</b>, same syntax as shown abov
 [500,1] call HG_fnc_addOrSubXP; // Sub 500
 ```
 
-<b>Add or sub kills count</b>
+<b>[Add or sub kills count](#add-or-sub-kills)</b>
 
 Has to be enabled in config first see <b>enableKillCount</b>
 
@@ -56,7 +56,7 @@ Has to be enabled in config first see <b>enableKillCount</b>
 [1,10] call HG_fnc_addOrSubKills; // Sub 10 kill count
 ```
 
-<b>Check if player has enough money</b>
+<b>[Check if player has enough money](#check-enough-money)</b>
 
 Returns:  
 true - Player has enough  
@@ -67,7 +67,7 @@ _has500Cash = [500] call HG_fnc_hasEnoughMoney; // Returns true if HG_Cash varia
 _has500InBank = [500,1] call HG_fnc_hasEnoughMoney; // Returns true if HG_Bank variable >= 500 else false
 ```
 
-<b>Return currency as text</b>
+<b>[Return currency as text](#return-currency-as-text)</b>
 
 <i>See function header for more infos (HG\Functions\Client\Generic\fn_currencyToText.sqf file)</i>
 
@@ -75,7 +75,7 @@ _has500InBank = [500,1] call HG_fnc_hasEnoughMoney; // Returns true if HG_Bank v
 _500Dollars = [500,true] call HG_fnc_currencyToText; // Returns $500
 ```
 
-<b>Check if passed value is numeric</b>
+<b>[Check if passed value is numeric](#check-value-numeric)</b>
  
 Returns:  
 true - Passed value is a number  
@@ -86,7 +86,7 @@ _isNumber = [500] call HG_fnc_isNumeric; // Returns true
 _isNumber = ["Banana"] call HG_fnc_isNumeric; // Returns false
 ```
 
-<b>Return classname config</b>
+<b>[Return classname config](#return-config)</b>
 
 Useful for when you want to retrieve an item/vehicle/etc display name
 
