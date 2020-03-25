@@ -31,6 +31,7 @@ _vehicle is the dynamically spawned vehicle in your script
 
 <b>[Add or sub cash](#add-or-sub-cash)</b>
 
+Case #1 - Local execution
 ```
 [500,0] call HG_fnc_addOrSubCash; // Add 500 to cash
 [500,1] call HG_fnc_addOrSubCash; // Sub 500 from cash
@@ -38,22 +39,44 @@ _vehicle is the dynamically spawned vehicle in your script
 [500,1,1] call HG_fnc_addOrSubCash; // Sub 500 from bank
 ```
 
+Case #2 - Remote execution (_unit refers to a player)
+```
+[500,0] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Add 500 to cash
+[500,1] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Sub 500 from cash
+[500,0,1] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Add 500 to bank
+[500,1,1] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Sub 500 from bank
+```
+
 <b>[Add or sub XP](#add-or-sub-xp)</b>
 
 Has to be enabled in config first see <b>enableXP</b>, same syntax as shown above:
 
+Case #1 - Local execution
 ```
 [500,0] call HG_fnc_addOrSubXP; // Add 500
 [500,1] call HG_fnc_addOrSubXP; // Sub 500
+```
+
+Case #2 - Remote execution (_unit refers to a player)
+```
+[500,0] remoteExecCall ["HG_fnc_addOrSubXP",_unit,false]; // Add 500
+[500,1] remoteExecCall ["HG_fnc_addOrSubXP",_unit,false]; // Sub 500
 ```
 
 <b>[Add or sub kills count](#add-or-sub-kills)</b>
 
 Has to be enabled in config first see <b>enableKillCount</b>
 
+Case #1 - Local execution
 ```
 [0,10] call HG_fnc_addOrSubKills; // Add 10 kill count
 [1,10] call HG_fnc_addOrSubKills; // Sub 10 kill count
+```
+
+Case #2 - Remote execution (_unit refers to a player)
+```
+[0,10] remoteExecCall ["HG_fnc_addOrSubKills",_unit,false]; // Add 10 kill count
+[1,10] remoteExecCall ["HG_fnc_addOrSubKills",_unit,false]; // Sub 10 kill count
 ```
 
 <b>[Check if player has enough money](#check-enough-money)</b>
