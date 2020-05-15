@@ -3,15 +3,21 @@
 _unit refers to the unit you want the rank to be set  
 "COLONEL" refers to the rank you want to set
 
+Case #1 - The function is used locally (e.g using addAction in init box on editor placed vehicle)
 ```
 [_unit,"COLONEL"] call HG_fnc_setRank;
+```
+
+Case #2 - Remote execution
+```
+["COLONEL"] remoteExecCall ["HG_fnc_setRank",_unit,false];
 ```
 
 <b>[Set vehicle ownership](#set-vehicle-ownership)</b>
 
 If you have a system in your mission that allows players to find vehicles on map and claim ownership, you can use this function:
 
-Case #1 - The function is used locally (e.g using addAction in init box on editor placed vehicle)
+Case #1 - Local execution
 ```
 this addAction["Claim this vehicle",{[(_this select 0)] call HG_fnc_setOwner},"",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
 ```
