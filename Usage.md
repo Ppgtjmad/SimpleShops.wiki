@@ -37,5 +37,10 @@ this addAction["<img image='HG\UI\Icons\car.paa' size='1.5'/><t color='#FF0000'>
 ```
 **"HG_DefaultDealer"** refers to the class in the dealers config (**HG_DealersCfg.h**), can be anything you want as long as it's defined in the proper config file
 
+_Units Shop_
+```
+this addAction["<img image='HG\UI\Icons\units.paa' size='1.5'/><t color='#FF0000'>"+(localize "STR_HG_UNITS_SHOP")+"</t>",{_this call HG_fnc_dialogOnLoadUnits},"HG_DefaultShop",0,false,false,"",'(alive player) && !dialog && player distance _target < 3'];
+```
+
 _ATM_  
 There is nothing to do, just enable it in config and find an ATM in game (only A3 default ATMs are detected) OR name any object with prefix **atm_** like so atm_whatever
