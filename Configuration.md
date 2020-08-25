@@ -7,6 +7,7 @@ HG\Config\HG_GaragesCfg.h
 HG\Config\HG_GearShopCfg.h
 HG\Config\HG_ItemsShopCfg.h
 HG\Config\HG_TradersCfg.h
+HG\Config\HG_UnitsShopCfg.h
 HG\Config\HG_VehiclesShopCfg.h
 ````
 
