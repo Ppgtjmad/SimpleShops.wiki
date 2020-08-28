@@ -1,4 +1,4 @@
-There are 7 config files:
+There are 8 config files:
 
 ````
 HG\Config\HG_Config.h
