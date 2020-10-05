@@ -124,3 +124,12 @@ _item = "arifle_MXC_F";
 _config = [_item] call HG_fnc_getConfig; // Returns "CfgWeapons"
 _name = getText(configFile >> _config >> _item >> "displayName"); // Returns "MXC 6.5 mm"
 ```
+
+### Drop physical money at unit's position
+
+Drops physical money inventory item on the ground
+
+```
+// I want 50 000 worth of bank notes
+[50000,player] call HG_fnc_moneyItem
+```
