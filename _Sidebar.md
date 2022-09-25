@@ -1,0 +1,20 @@
+## Implementation
+* [Home][implementation]
+## Configuration
+* [Home][configuration]
+## Usage
+* [Home][usage]
+## Database
+* [Home][database]
+## Variables
+* [Home][variables]
+## Functions
+* [Home][functions]
+
+[home]: https://github.com/Ppgtjmad/SimpleShops/wiki
+[implementation]: https://github.com/Ppgtjmad/SimpleShops/wiki
+[configuration]: https://github.com/Ppgtjmad/SimpleShops/wiki
+[usage]: https://github.com/Ppgtjmad/SimpleShops/wiki
+[database]: https://github.com/Ppgtjmad/SimpleShops/wiki
+[variables]: https://github.com/Ppgtjmad/SimpleShops/wiki
+[functions]: https://github.com/Ppgtjmad/SimpleShops/wiki
