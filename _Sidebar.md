@@ -1,20 +1,33 @@
 ## Implementation
-* [Home][implementation]
+* [Overview][home]
 ## Configuration
-* [Home][configuration]
+* [Config Files][home]
 ## Usage
-* [Home][usage]
+* [Items Shop][home]
+* [Gear Shop][home]
+* [Vehicles Shop][home]
+* [Virtual Garage][home]
+* [Trader][home]
+* [Dealer][home]
+* [Units Shop][home]
+* [ATM][home]
 ## Database
-* [Home][database]
+* [Setup][home]
 ## Variables
-* [Home][variables]
+* [HG_XP][home]
+* [HG_Cash][home]
+* [HG_Bank][home]
+* [HG_Kills][home]
 ## Functions
-* [Home][functions]
+* [Set player rank][home]
+* [Set vehicle ownership][home]
+* [Add or sub cash][home]
+* [Add or sub XP][home]
+* [Add or sub kills count][home]
+* [Check if player has enough money][home]
+* [Return currency as text][home]
+* [Check if passed value is numeric][home]
+* [Return classname config][home]
+* [Drop physical money at unit's position][home]
 
 [home]: https://github.com/Ppgtjmad/SimpleShops/wiki
-[implementation]: https://github.com/Ppgtjmad/SimpleShops/wiki
-[configuration]: https://github.com/Ppgtjmad/SimpleShops/wiki/configuration
-[usage]: https://github.com/Ppgtjmad/SimpleShops/wiki
-[database]: https://github.com/Ppgtjmad/SimpleShops/wiki
-[variables]: https://github.com/Ppgtjmad/SimpleShops/wiki
-[functions]: https://github.com/Ppgtjmad/SimpleShops/wiki
