@@ -40,3 +40,4 @@
 [dealer]: https://github.com/Ppgtjmad/SimpleShops/wiki/usage#dealer
 [units-shop]: https://github.com/Ppgtjmad/SimpleShops/wiki/usage#units-shop
 [atm]: https://github.com/Ppgtjmad/SimpleShops/wiki/usage#atm
+[database]: https://github.com/Ppgtjmad/SimpleShops/wiki/database
