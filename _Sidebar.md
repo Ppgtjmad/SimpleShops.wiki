@@ -1,7 +1,7 @@
 ## Implementation
 * [Overview][home]
 ## Configuration
-* [Config Files][home]
+* [Config Files][config-files]
 ## Usage
 * [Items Shop][home]
 * [Gear Shop][home]
@@ -31,3 +31,4 @@
 * [Drop physical money at unit's position][home]
 
 [home]: https://github.com/Ppgtjmad/SimpleShops/wiki
+[config-files]: https://github.com/Ppgtjmad/SimpleShops/wiki/config-files
