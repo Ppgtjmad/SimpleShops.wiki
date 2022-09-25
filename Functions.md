@@ -18,6 +18,7 @@ _unit refers to a player object
 ```
 ["COLONEL"] remoteExecCall ["HG_fnc_setRank",_unit,false]; // _unit is now COLONEL
 ```
+---
 
 ### Set vehicle ownership
 If you have a system in your mission that allows players to find vehicles on map and claim ownership, you can use this function:
@@ -48,6 +49,8 @@ _vehicle is the dynamically spawned vehicle in your script
 [_vehicle,["Claim this vehicle",{[(_this select 0)] call HG_fnc_setOwner},"",0,false,false,"",'(alive player) && !dialog && player distance _target < 3']] remoteExec ["addAction",-2,true];
 ```
 
+---
+
 ### Add or sub cash
 
 **Function**<br>
@@ -76,6 +79,8 @@ _unit refers to a player
 [500,1,1] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Sub 500 from bank
 ```
 
+---
+
 ### Add or sub XP
 Has to be enabled in config first see **enableXP**
 
@@ -99,6 +104,8 @@ _unit refers to a player
 [500,0] remoteExecCall ["HG_fnc_addOrSubXP",_unit,false]; // Add 500
 [500,1] remoteExecCall ["HG_fnc_addOrSubXP",_unit,false]; // Sub 500
 ```
+
+---
 
 ### Add or sub kills count
 Has to be enabled in config first see **enableKillCount**
@@ -124,6 +131,8 @@ _unit refers to a player
 [1,10] remoteExecCall ["HG_fnc_addOrSubKills",_unit,false]; // Sub 10 kills
 ```
 
+---
+
 ### Check if player has enough money
 
 **Function**<br>
@@ -140,6 +149,8 @@ _has500Cash = [500] call HG_fnc_hasEnoughMoney; // Returns true if HG_Cash varia
 _has500InBank = [500,1] call HG_fnc_hasEnoughMoney; // Returns true if HG_Bank variable >= 500 else false
 ```
 
+---
+
 ### Return currency as text
 
 **Function**<br>
@@ -154,6 +165,8 @@ STRING - Formatted text
 ```
 _500Dollars = [500,true] call HG_fnc_currencyToText; // Returns $500
 ```
+
+---
 
 ### Check if passed value is numeric
 
@@ -170,6 +183,8 @@ _isNumber = [500] call HG_fnc_isNumeric; // Returns true
 _isNumber = ["Banana"] call HG_fnc_isNumeric; // Returns false
 ```
 
+---
+
 ### Return classname config
 Useful for when you want to retrieve an item/vehicle/etc display name
 
@@ -185,6 +200,8 @@ _item = "arifle_MXC_F";
 _config = [_item] call HG_fnc_getConfig; // Returns "CfgWeapons"
 _name = getText(configFile >> _config >> _item >> "displayName"); // Returns "MXC 6.5 mm"
 ```
+
+---
 
 ### Drop physical money at unit's position
 Drops physical money inventory item on the ground
