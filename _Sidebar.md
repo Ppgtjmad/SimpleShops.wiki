@@ -13,7 +13,7 @@
 
 [home]: https://github.com/Ppgtjmad/SimpleShops/wiki
 [implementation]: https://github.com/Ppgtjmad/SimpleShops/wiki
-[configuration]: https://github.com/Ppgtjmad/SimpleShops/wiki
+[configuration]: https://github.com/Ppgtjmad/SimpleShops/configuration
 [usage]: https://github.com/Ppgtjmad/SimpleShops/wiki
 [database]: https://github.com/Ppgtjmad/SimpleShops/wiki
 [variables]: https://github.com/Ppgtjmad/SimpleShops/wiki
