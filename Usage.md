@@ -1,4 +1,4 @@
-Actions to open shop dialogs (from editor placed object):
+Actions to open shop dialogs (from editor placed objects):
 
 ### Items Shop
 ```
