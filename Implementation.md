@@ -12,6 +12,7 @@ Open your <b>description.ext</b> & add this at the end:
 class RscTitles
 {
     #include "HG\UI\Dialogs\HG_HUD.h"
+    #include "HG\UI\Dialogs\HG_Tags.h"
 };
 
 class CfgClient
