@@ -11,7 +11,7 @@ HG\Config\HG_UnitsShopCfg.h
 HG\Config\HG_VehiclesShopCfg.h
 ````
 
-To be able to use the admin menu in editor/singleplayer & in multiplayer as well the admins array should look like this (see HG_Config.h):
+To be able to use the admin menu in both editor/singleplayer & multiplayer the admins array should look like this (see [HG_Config.h](https://github.com/Ppgtjmad/SimpleShops/blob/master/HG/Config/HG_Config.h)):
 
 ```
 admins[] = {"_SP_PLAYER_","YOUR_PUID_HERE","SOMEONE_ELSE_PUID_HERE","ETC"}; // In SP getPlayerUID player command returns "_SP_PLAYER_"
