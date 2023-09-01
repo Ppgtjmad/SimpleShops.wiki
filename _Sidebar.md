@@ -29,6 +29,8 @@
 * [Check if passed value is numeric][6-8]
 * [Return classname config][6-9]
 * [Drop physical money at unit's position][6-10]
+## Interaction
+* [Keys][7-1]
 
 [1-1]: https://github.com/Ppgtjmad/SimpleShops/wiki/implementation
 [2-1]: https://github.com/Ppgtjmad/SimpleShops/wiki/configuration
@@ -55,3 +57,4 @@
 [6-8]: https://github.com/Ppgtjmad/SimpleShops/wiki/functions#check-if-passed-value-is-numeric
 [6-9]: https://github.com/Ppgtjmad/SimpleShops/wiki/functions#return-classname-config
 [6-10]: https://github.com/Ppgtjmad/SimpleShops/wiki/functions#drop-physical-money-at-units-position
+[7-1]: https://github.com/Ppgtjmad/SimpleShops/wiki/Interaction
