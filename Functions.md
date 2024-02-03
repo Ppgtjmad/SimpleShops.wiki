@@ -64,19 +64,19 @@ Nothing
 
 Case #1 - Local execution
 ```
-[500,0] call HG_fnc_addOrSubCash; // Add 500 to cash
-[500,1] call HG_fnc_addOrSubCash; // Sub 500 from cash
-[500,0,1] call HG_fnc_addOrSubCash; // Add 500 to bank
-[500,1,1] call HG_fnc_addOrSubCash; // Sub 500 from bank
+[500,0] call HG_fnc_addOrSubCash; // Adds 500 to cash
+[500,1] call HG_fnc_addOrSubCash; // Subs 500 from cash
+[500,0,1] call HG_fnc_addOrSubCash; // Adds 500 to bank
+[500,1,1] call HG_fnc_addOrSubCash; // Subs 500 from bank
 ```
 
 Case #2 - Remote execution<br>
 _unit refers to a player
 ```
-[500,0] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Add 500 to cash 
-[500,1] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Sub 500 from cash 
-[500,0,1] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Add 500 to bank 
-[500,1,1] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Sub 500 from bank
+[500,0] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Adds 500 to cash 
+[500,1] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Subs 500 from cash 
+[500,0,1] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Adds 500 to bank 
+[500,1,1] remoteExecCall ["HG_fnc_addOrSubCash",_unit,false]; // Subs 500 from bank
 ```
 
 ---
@@ -94,15 +94,15 @@ Nothing
 
 Case #1 - Local execution
 ```
-[500,0] call HG_fnc_addOrSubXP; // Add 500
-[500,1] call HG_fnc_addOrSubXP; // Sub 500
+[500,0] call HG_fnc_addOrSubXP; // Adds 500
+[500,1] call HG_fnc_addOrSubXP; // Subs 500
 ```
 
 Case #2 - Remote execution<br>
 _unit refers to a player
 ```
-[500,0] remoteExecCall ["HG_fnc_addOrSubXP",_unit,false]; // Add 500
-[500,1] remoteExecCall ["HG_fnc_addOrSubXP",_unit,false]; // Sub 500
+[500,0] remoteExecCall ["HG_fnc_addOrSubXP",_unit,false]; // Adds 500
+[500,1] remoteExecCall ["HG_fnc_addOrSubXP",_unit,false]; // Subs 500
 ```
 
 ---
@@ -120,15 +120,15 @@ Nothing
 
 Case #1 - Local execution
 ```
-[0,10] call HG_fnc_addOrSubKills; // Add 10 kills
-[1,10] call HG_fnc_addOrSubKills; // Sub 10 kills
+[0,10] call HG_fnc_addOrSubKills; // Adds 10 kills
+[1,10] call HG_fnc_addOrSubKills; // Subs 10 kills
 ```
 
 Case #2 - Remote execution<br>
 _unit refers to a player
 ```
-[0,10] remoteExecCall ["HG_fnc_addOrSubKills",_unit,false]; // Add 10 kills
-[1,10] remoteExecCall ["HG_fnc_addOrSubKills",_unit,false]; // Sub 10 kills
+[0,10] remoteExecCall ["HG_fnc_addOrSubKills",_unit,false]; // Adds 10 kills
+[1,10] remoteExecCall ["HG_fnc_addOrSubKills",_unit,false]; // Subs 10 kills
 ```
 
 ---
