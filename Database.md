@@ -18,14 +18,21 @@ Password = changeme
 
 * Move **@extDB3** & extDB3\\**tbbmalloc.dll** & extDB3\\**tbbmalloc_x64.dll** to your Arma 3 root directory
 * Open Database folder and run **HG_SimpleShops.sql** against your database
-* To enable it open **HG_Config.h** find l.110:
+* To enable database saving open **HG_Config.h** find l.118:
 
 ```
 savingMethod = "Profile";
 ```
 
 **savingMethod** has to be set to **"extDB"**  
-**extDBProtocol** has to be either **"SQL"** (for raw sql) or **"SQL_CUSTOM"** (for prepared statements)
+**extDBProtocol** has to be either **"SQL"** (for raw sql) or **"SQL_CUSTOM"** (for prepared statements -> recommended)
 
-* Don't forget to add **@extDB3** to your launch parameters! (If testing locally e.g on your computer BattlEye will block extDB dll from loading... so disable BattlEye first in launcher)
+```
+savingMethod = "extDB";
+extDBProtocol = "SQL_CUSTOM";
+``` 
+
+* Don't forget to add **@extDB3** to your launch parameters! 
+## Important
+**BattlEye will prevent extDB.dll from loading if you're hosting a server on your computer (in editor too)... so disable BattlEye in A3 launcher beforehand**
 
