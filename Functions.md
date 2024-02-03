@@ -8,7 +8,7 @@
 **Returns**<br>
 Nothing
 
-Case #1 - Local execution (e.g using addAction in init box on editor placed vehicle)
+Case #1 - Local execution (e.g using addAction in init box on editor placed object)
 ```
 [player,"COLONEL"] call HG_fnc_setRank; // Sets COLONEL rank on you
 ```
