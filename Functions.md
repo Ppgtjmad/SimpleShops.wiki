@@ -209,7 +209,7 @@ Drops physical money inventory item on the ground
 **Function**<br>
 [HG_fnc_moneyItem](https://github.com/Ppgtjmad/SimpleShops/blob/master/HG/Functions/Client/Generic/fn_moneyItem.sqf)<br>
 **Parameters**<br>
-0 - INTEGER - Amount of cash<br>
+0 - INTEGER - Amount of cash (has to be a multiple of 5)<br>
 1 - OBJECT - Object you want the money to be dropped at<br>
 **Returns**<br>
 Nothing
